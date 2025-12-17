@@ -1,17 +1,10 @@
-# Personal Task Reminder App (Go)
+# Go Task Reminder App
 
-## Overview
-This is a beginner-friendly Go web application that allows users to add, view, and clear tasks through a simple web interface.
-
-## Technology Used
-- Go (Golang)
-- HTML & CSS (rendered from Go)
-
-## Requirements
-- Go 1.20+
-- Any modern browser
+A beginner-friendly Task Reminder web application built using Go.
 
 ## How to Run
-1. Open terminal in the project folder
-2. Run:
-go run main.go-
+1. Install Go
+2. Clone the repo
+3. Run:
+   ```bash
+   go run main.go
